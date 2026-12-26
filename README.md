@@ -375,6 +375,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://www.chronulus.com/favicon/chronulus-logo-blue-on-alpha-square-128x128.ico" alt="Chronulus AI Logo" height="14" width="14"> [Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp) -  Predict anything with Chronulus AI multimodal forecasting and prediction agents ([Watch Demos on Youtube](https://youtube.com/playlist?list=PLPLu09ZbT8KKS04V6SSm2Acjv43FKq329&si=n2YER2in4gOqwssY)).
 - <img src="https://www.creatify.ai/favicon.ico" height="14"/> [Creatify](https://github.com/TSavo/creatify-mcp) - MCP Server that exposes Creatify AI API capabilities for AI video generation, including avatar videos, URL-to-video conversion, text-to-speech, and AI-powered editing tools.
 - <img src="https://www.svgrepo.com/show/495208/data.svg" height="14"/> [ZenML](https://github.com/zenml-io/mcp-zenml)<sup><sup>⭐</sup></sup> - Chat with your MLOps and LLMOps pipelines using the [ZenML](https://www.zenml.io) MCP server
+- <img src="https://kling.ai/favicon.ico" height="14"/> [Kling AI](https://github.com/klingai-tech/claude-plugin)<sup><sup>⭐</sup></sup> - Official hosted Streamable HTTP Remote MCP server (OAuth 2.1 PKCE + DCR) for Kling Video 4.5 Preview / 4.0, Kling Image 4.0, Omni-Reference, Motion Control, Audio 1.0, and Elements across Global (`https://kling.ai/mcp/plugin`) and China Mainland (`https://klingai.com/mcp/plugin`).
 
 <br />
 
